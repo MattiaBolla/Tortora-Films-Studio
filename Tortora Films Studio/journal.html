@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Journal</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://use.typekit.net/ssq3muv.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="fixed top-0 left-0 z-50 w-full">
+  <nav class="glass-nav relative flex h-[137px] items-center px-[50px] max-lg:h-[100px] max-lg:px-[24px]">
+
+  <!-- MENU SINISTRA DESKTOP -->
+  <ul class="flex items-center gap-[40px] font-proxima text-[13px] font-medium text-white max-xl:gap-[22px] max-lg:hidden">
+  <li><a href="index.html" class="nav-link">Home</a></li>
+
+  <li class="group relative">
+    <a href="#" class="nav-link">Services</a>
+
+    <div class=" rounded-xl absolute left-1/2 top-full z-50 mt-[18px] w-[220px] -translate-x-1/2 bg-white px-[24px] py-[22px] opacity-0 shadow-lg transition-all duration-300 group-hover:visible group-hover:opacity-100">
+      <div class="flex flex-col gap-[18px] text-center font-proxima text-[13px] font-medium text-[#333333]">
+        <a href="elopement.html" class="transition duration-300 hover:text-[#AA9C86]">Elopement</a>
+        <a href="destination-wedding.html" class="transition duration-300 hover:text-[#AA9C86]">Destination Wedding</a>
+      </div>
+    </div>
+  </li>
+
+  <li><a href="love-stories.html" class="nav-link">Love Stories</a></li>
+  <li><a href="Special Destination.html" class="nav-link">Special Destination</a></li>
+  <li><a href="journal.html" class="nav-link">Journal</a></li>
+</ul>
+
+  <!-- HAMBURGER MOBILE -->
+  <button id="menu-btn" class="hidden max-lg:flex flex-col gap-[6px]">
+    <span class="block h-[2px] w-[28px] bg-white"></span>
+    <span class="block h-[2px] w-[28px] bg-white"></span>
+    <span class="block h-[2px] w-[28px] bg-white"></span>
+  </button>
+
+  <a href="index.html" class="absolute left-1/2 -translate-x-1/2 w-[200px] max-lg:w-[160px]">
+    <img src="./img/logo.svg" alt="Tortora Films Studio" class="w-full">
+  </a>
+
+  <!-- MENU DESTRA DESKTOP -->
+  <div class="ml-auto flex items-center gap-[36px] font-proxima text-[15px] font-medium text-white max-lg:hidden">
+    <a href="Let's Connect!.html" class="connect-btn">Let’s Connect</a>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="hidden absolute left-0 top-full w-full bg-[#5A4E49] backdrop-blur-md px-[24px] py-[32px]">
+  <ul class="flex flex-col gap-[24px] font-proxima text-[15px] text-center font-medium text-white">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+
+    <li>
+      <details class="group">
+        <summary class="mx-auto inline-flex w-fit cursor-pointer list-none nav-link [&::-webkit-details-marker]:hidden">Services</summary>
+
+        <div class="mt-[18px] flex flex-col gap-[14px] font-proxima text-[13px] font-medium text-white/80">
+          <a href="destination-wedding.html" class="transition duration-300 hover:text-white">
+            Destination Wedding
+          </a>
+
+          <a href="elopement.html" class="transition duration-300 hover:text-white">
+            Elopement
+          </a>
+        </div>
+      </details>
+    </li>
+
+    <li><a href="love-stories.html" class="nav-link">Love Stories</a></li>
+    <li><a href="Special Destination.html" class="nav-link">Special Destination</a></li>
+    <li><a href="journal.html" class="nav-link">Journal</a></li>
+    <li><a href="Let's Connect!.html" class="connect-btn inline-block w-fit">Let’s Connect</a></li>
+  </ul>
+</div>
+
+</nav>
+</header> 
+
+
+  <main>
+
+    <!-- IMG HEADER -->
+    <section class="standard-header hero relative h-[690px] overflow-hidden max-md:h-[500px] ">
+      
+      <img src="./img/header journal.jpg" alt="" class="absolute inset-0 h-full w-full object-cover">
+
+
+      <div class="relative z-10 flex h-full items-center justify-center px-[40px] text-center max-sm:px-[20px]">
+        <h1 class="font-americana text-[48px] italic uppercase leading-[1.12] text-white max-lg:text-[42px] max-md:text-[34px] max-sm:text-[28px]">
+          MY WEDDING JOURNAL IS A DIARY OF<br class="max-sm:hidden">
+          IDEAS TO BE SHARED
+        </h1>
+      </div>
+
+    </section>
+
+
+    <!-- JOURNAL CONTENT -->
+    <section class="mx-[200px] grid grid-cols-12 gap-[24px] py-[80px] max-xl:mx-[80px] max-lg:mx-[40px] max-md:mx-[20px] max-sm:mx-[10px]">
+
+      <!-- COLONNA ARTICOLI -->
+      <div class="col-span-8 grid grid-cols-2 gap-[24px] max-lg:col-span-12 max-md:grid-cols-1">
+
+  <!-- POST 1 -->
+  <div class="journal-card overflow-hidden rounded-[8px] shadow-lg">
+    <div class="card-img-hover">
+      <img src="./img/TRENDS.png" alt="" class="h-[220px] w-full object-cover">
+      <div class="card-img-overlay">
+        <p>Read more</p>
+      </div>
+    </div>
+
+    <div class="px-[36px] py-[28px] text-center max-sm:px-[24px]">
+      <p class="font-proxima text-[12px] uppercase tracking-[0.12em] text-[#B8AAA3]">— TRENDS</p>
+
+      <h2 class="mt-[28px] font-americana text-[24px] italic leading-[1.1] text-[#5B403A] max-sm:text-[22px]">2026 Italian Wedding Video Trends American Couples Love</h2>
+
+      <p class="mt-[24px] font-proxima text-[14px] leading-[1.8] text-[#333333] max-sm:text-[13px]">Discover the top 2026 wedding video trends American couples are choosing for their Italian destination weddings. From cinematic storytelling to drone.</p>
+
+      <div class="mt-[28px] border-t border-[#C9C0BE] pt-[18px] font-proxima text-[13px] text-[#333333] max-sm:text-[12px]">August 31 - 2025 · 5 min</div>
+    </div>
+  </div>
+
+
+  <!-- POST 2 -->
+  <div class="journal-card2 overflow-hidden rounded-[8px] shadow-lg">
+    <div class="card-img-hover">
+      <img src="./img/LOCATION.png" alt="Wedding in Portovenere" class="h-[220px] w-full object-cover">
+      <div class="card-img-overlay">
+        <p>Read more</p>
+      </div>
+    </div>
+
+    <div class="px-[36px] py-[28px] text-center max-sm:px-[24px]">
+      <p class="font-proxima text-[12px] uppercase tracking-[0.12em] text-[#B8AAA3]">— LOCATION</p>
+
+      <h2 class="mt-[28px] font-americana text-[24px] italic leading-[1.1] text-[#5B403A] max-sm:text-[22px]">Epic Wedding in Portovenere: Love, Storms, and Medieval Romance</h2>
+
+      <p class="mt-[24px] font-proxima text-[14px] leading-[1.8] text-[#333333] max-sm:text-[13px]">Witness the epic wedding of Dasha and Fabio at San Pietro Church in Portovenere, featuring dramatic storms, and a breathtaking teaser.</p>
+
+      <div class="mt-[28px] border-t border-[#C9C0BE] pt-[18px] font-proxima text-[13px] text-[#333333] max-sm:text-[12px]">July 05 - 2024 · 3 min</div>
+    </div>
+  </div>
+
+
+  <!-- POST 3 -->
+  <div class="journal-card3 overflow-hidden rounded-[8px] shadow-lg">
+    <div class="card-img-hover">
+      <img src="./img/AWARDS.png" alt="Best wedding videographer in Italy" class="h-[220px] w-full object-cover">
+      <div class="card-img-overlay">
+        <p>Read more</p>
+      </div>
+    </div>
+
+    <div class="px-[36px] py-[28px] text-center max-sm:px-[24px]">
+      <p class="font-proxima text-[12px] uppercase tracking-[0.12em] text-[#B8AAA3]">— AWARDS</p>
+
+      <h2 class="mt-[28px] font-americana text-[24px] italic leading-[1.1] text-[#5B403A] max-sm:text-[22px]">Who is the Best Wedding Videographer in Italy 2023?</h2>
+
+      <p class="mt-[24px] font-proxima text-[14px] leading-[1.8] text-[#333333] max-sm:text-[13px]">Andrea Tortora Films is named the Best Wedding Videographer in Italy 2023! Discover more about this award-winning project.</p>
+
+      <div class="mt-[28px] border-t border-[#C9C0BE] pt-[18px] font-proxima text-[13px] text-[#333333] max-sm:text-[12px]">June 21 - 2024 · 3 min</div>
+    </div>
+  </div>
+
+</div>
+
+      <!-- LINEA VERTICALE -->
+      <div class="col-span-1 flex justify-center max-lg:hidden">
+        <div class="h-full w-[1px] bg-[#C9C0BE]"></div>
+      </div>
+
+
+      <!-- SIDEBAR -->
+      <aside class="col-span-3 max-lg:col-span-12 max-lg:grid max-lg:grid-cols-2 max-lg:gap-[48px] max-md:grid-cols-1">
+
+        <!-- INTRO -->
+        <div>
+          <h3 class="subtitles font-proxima text-[18px] font-semibold text-[#111111]">
+            Hey curious dreamers!
+          </h3>
+
+          <p class="text-dreamers mt-[18px] font-proxima text-[14px] leading-[1.8] text-[#111111] max-sm:text-[13px]">
+            If you're planning your wedding or simply curious about organising such a special event, you can't miss my Wedding Journal! It's a diary full of ideas, advice, inspiration, and, above all, emotions, created specifically for you.
+          </p>
+
+          <div class="icons-journal mt-[20px] flex items-center gap-[24px] font-proxima text-[22px] font-semibold text-white">
+          <a href="https://www.facebook.com/AndreaTortoraVideomaker" class="social-link">
+            <img src="img/facebook nero.svg" alt="">
+          </a>
+          <a href="https://www.instagram.com/andreatortorafilms/" class="social-link">
+            <img src="img/instagram nero.svg" alt="">
+          </a>
+          <a href="https://www.youtube.com/@andreatortorafilms" class="social-link">
+            <img src="img/youtube nero.svg" alt="">
+          </a>
+          <a href="https://www.vimeo.com/andreatortorafilms" class="social-link">
+            <img src="img/vimeo nero.svg" alt="">
+          </a>
+        </div>
+
+
+        <!-- POPULAR POSTS -->
+         <div class=" popular-posts mt-8 max-lg:col-span-6 max-sm:col-span-12">
+        <h2 class="font-proxima text-[18px] text-[#2D2D2D] font-semibold">Popular Posts</h2>
+
+        <div class="mt-[32px] flex flex-col gap-[20px]">
+
+          <div class="flex gap-[16px]">
+              <img src="./img/TRENDS.png" alt="" class="h-[74px] w-[74px] rounded-[6px] object-cover">
+              <div>
+                <p class="footer-text font-proxima text-[15px] text-[#2D2D2D] leading-[1.4]">2026 Italian Wedding Video Trends American Couples Love</p>
+                <p class="mt-[6px] font-proxima text-[12px] text-[#B8AAA3]">August 31 - 2025</p>
+              </div>
+            </div>
+
+          <div class="flex gap-[16px]">
+              <img src="./img/LOCATION.png" alt="" class="h-[74px] w-[74px] rounded-[6px] object-cover">
+              <div>
+                <p class="footer-text text-[15px] text-[#2D2D2D] leading-[1.4]">
+                  Epic Wedding in Portovenere: Love and Medieval Romance
+                </p>
+                <p class="mt-[6px] font-proxima text-[12px] text-[#B8AAA3]">July 05 - 2024</p>
+              </div>
+            </div>
+
+          <div class="flex gap-[16px]">
+              <img src="./img/AWARDS.png" alt="" class="h-[74px] w-[74px] rounded-[6px] object-cover">
+              <div>
+                <p class=" footer-text text-[15px] text-[#2D2D2D] leading-[1.4]">
+                  Who is the Best Wedding Videographer in Italy 2023?
+                </p>
+                <p class="mt-[6px] font-proxima text-[12px] text-[#B8AAA3]">June 21 - 2024</p>
+              </div>
+            </div>
+
+        </div>
+      </div>
+
+
+        <!-- CATEGORIES -->
+        <div class="mt-[64px] max-lg:mt-0 max-md:mt-[48px]">
+          <h3 class="subtitles2 font-proxima text-[18px] font-semibold text-[#111111]">
+            Categories
+          </h3>
+
+          <div class="categories mt-[20px] flex flex-col gap-[18px] font-proxima text-[14px] uppercase text-[#333333]">
+            <a class="footer-text" href="#">— Trends</a>
+            <a class="footer-text" href="#">— Location</a>
+            <a class="footer-text" href="#">— Awards</a>
+          </div>
+        </div>
+
+
+        <!-- TAGS -->
+        <div class=" tags mt-[64px] max-lg:mt-0 max-md:mt-[48px]">
+          <h3 class="subtitles3 font-proxima text-[18px] font-semibold text-[#111111]">
+            Tags
+          </h3>
+
+          <button class="mt-[10px]col-span-1 footer-btn">TRENDS</button>
+            <button class="mt-[10px] col-span-1 footer-btn">LOCATION</button>
+            <button class=" mt-[10px] col-span-1 footer-btn">AWARDS</button>
+          </div>
+        </div>
+
+      </aside>
+
+    </section>
+
+  </main>
+
+  <!--FOOTER-->
+
+<footer class="mt-[100px] max-md:mt-[10px] bg-[#2D2D2D] text-white">
+
+  <div class="flex w-full items-center gap-[80px] pt-[60px] max-md:gap-[32px]">
+    <div class="h-[1px] flex-1 bg-white/40"></div>
+    <img src="./img/simbolo bianco.svg" alt="" class="w-[56px]">
+    <div class="h-[1px] flex-1 bg-white/40"></div>
+  </div>
+
+ 
+<!--CONTENUTI-->
+
+  <div class="mx-[200px] pb-[60px] pt-[90px] max-xl:mx-[80px] max-lg:mx-[40px] max-md:mx-[20px] max-sm:mx-[10px]">
+
+    <div class="grid grid-cols-12 gap-[24px]">
+ 
+      <!--COL 1 -POST JOURNAL-->
+      
+      <div class="col-span-3 max-lg:col-span-6 max-sm:col-span-12">
+        <h2 class="font-proxima text-[18px] font-semibold text-white">Popular Posts</h2>
+
+        <div class="mt-[32px] flex flex-col gap-[34px]">
+
+          <div class="flex gap-[16px]">
+              <img src="./img/TRENDS.png" alt="" class="h-[74px] w-[74px] rounded-[6px] object-cover">
+              <div>
+                <p class="footer-text font-proxima text-[15px] text-white leading-[1.4]">2026 Italian Wedding Video Trends American Couples Love</p>
+                <p class="mt-[6px] font-proxima text-[12px] text-[#B8AAA3]">August 31 - 2025</p>
+              </div>
+            </div>
+
+          <div class="flex gap-[16px]">
+              <img src="./img/LOCATION.png" alt="" class="h-[74px] w-[74px] rounded-[6px] object-cover">
+              <div>
+                <p class="footer-text text-[15px] text-white leading-[1.4]">
+                  Epic Wedding in Portovenere: Love, Storms, and Medieval Romance
+                </p>
+                <p class="mt-[6px] font-proxima text-[12px] text-[#B8AAA3]">July 05 - 2024</p>
+              </div>
+            </div>
+
+          <div class="flex gap-[16px]">
+              <img src="./img/AWARDS.png" alt="" class="h-[74px] w-[74px] rounded-[6px] object-cover">
+              <div>
+                <p class=" footer-text text-[15px] text-white leading-[1.4]">
+                  Who is the Best Wedding Videographer in Italy 2023?
+                </p>
+                <p class="mt-[6px] font-proxima text-[12px] text-[#B8AAA3]">June 21 - 2024</p>
+              </div>
+            </div>
+
+        </div>
+      </div>
+
+      <!--COL 2 - CATEGORIE E TAG-->
+
+    <div class="col-span-3 max-lg:col-span-6 max-sm:col-span-12">
+        <h2 class="font-proxima text-[18px] font-semibold text-white">Categories</h2>
+
+        <div class="mt-[32px] flex flex-col gap-[20px]">
+
+          <div class="grid grid-cols-1">
+            <p class="flex items-center gap-[12px] text-[#AA9C86]"><span class="h-[1px] w-[18px] bg-[#AA9C86]"></span>TRENDS</p>
+          </div>
+
+          <div class="grid grid-cols-1">
+            <p class="flex items-center gap-[12px] text-[#AA9C86]"><span class="h-[1px] w-[18px] bg-[#AA9C86]"></span>LOCATION</p>
+          </div>
+
+          <div class="grid grid-cols-1">
+            <p class="flex items-center gap-[12px] text-[#AA9C86]"><span class="h-[1px] w-[18px] bg-[#AA9C86]"></span>AWARDS</p>
+          </div>
+
+          <h2 class="font-proxima text-[18px] font-semibold text-white">Tags</h2>
+
+          <div class="grid grid-cols-3 gap-[24px]">
+            <button class="col-span-1 footer-btn">TRENDS</button>
+            <button class="col-span-1 footer-btn">LOCATION</button>
+            <button class="col-start-1 col-span-1 footer-btn">AWARDS</button>
+          </div>
+
+        </div>
+      </div>
+      
+
+      <!--COL 3 MENU E AIUTO-->
+
+      <div class="col-span-3 max-lg:col-span-6 max-sm:col-span-12">
+        <h2 class="font-proxima text-[18px] font-semibold text-white">
+          Learn More
+        </h2>
+
+        <div class="mt-[28px] flex flex-col gap-[24px] font-proxima text-[15px] text-white">
+          <a href="Special Destination.html" class="footer-text">Special Destination</a>
+          <a href="love-stories.html" class="footer-text">Love Stories</a>
+          <a href="journal.html" class="footer-text">Journal</a>
+        </div>
+
+        <h2 class="mt-[44px] font-proxima text-[18px] font-semibold text-white">
+          Need Help?
+        </h2>
+
+        <div class="mt-[28px] flex flex-col gap-[24px] font-proxima text-[15px] text-white">
+          <a href="#" class="footer-text">Privacy Policy</a>
+          <a href="#" class="footer-text">Cookie Policy</a>
+        </div>
+      </div>
+
+      <!--CONTATTI-->
+
+      <div class="col-span-3 max-lg:col-span-6 max-sm:col-span-12">
+        <h2 class="font-proxima text-[18px] font-semibold text-white">
+          Let's Connect
+        </h2>
+
+        <div class="my-[28px] flex flex-col gap-[24px] font-proxima text-[15px] text-white/85">
+          <a href="mailto:info@andreatortorafilms.com" class="footer-text">Info@andreatortorafilms.com</a>
+          <a href="tel:+393495562995" class="footer-text">+39 349 5562 995</a>
+        </div>
+
+        <button class="footer-btn col-span-2">Request information</button>
+
+        <h2 class="mt-[44px] font-proxima text-[18px] font-semibold text-white">
+          Elsewhere
+        </h2>
+
+        <div class="mt-[20px] flex items-center gap-[24px] font-proxima text-[22px] font-semibold text-white">
+          <a href="https://www.facebook.com/AndreaTortoraVideomaker" class="social-link">
+            <img src="img/facebook.svg" alt="">
+          </a>
+          <a href="https://www.instagram.com/andreatortorafilms/" class="social-link">
+            <img src="img/instagram.svg" alt="">
+          </a>
+          <a href="https://www.youtube.com/@andreatortorafilms" class="social-link">
+            <img src="img/youtube.svg" alt="">
+          </a>
+          <a href="https://www.vimeo.com/andreatortorafilms" class="social-link">
+            <img src="img/vimeo.svg" alt="">
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="mt-[90px] text-center font-proxima text-[15px] text-white/80">
+      © 2026 Andrea Tortora Films. All rights reserved. VAT Number 04433970169.
+    </p>
+
+  </div>
+
+</footer>
+
+
+  <!-- GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+  <!-- JS personale -->
+  <script src="script.js"></script>
+</body>
+</html>

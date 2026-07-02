@@ -1,0 +1,433 @@
+@font-face {
+  font-family: "Americana Std";
+  src: url("./fonts/AmericanaStd.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Americana Std";
+  src: url("./fonts/AmericanaStd-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+}
+
+.font-americana {
+  font-family: "Americana Std", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "proxima-nova", sans-serif;
+}
+
+.glass-nav {
+  width: 100%;
+
+  background: #C9C0BE 0.08;
+
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+
+  border: 1px solid rgba(255, 255, 255, 0.24);
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.08),
+    0 20px 80px rgba(0, 0, 0, 0.22);
+}
+
+
+.nav-link {
+  position: relative;
+  color: rgba(255, 255, 255, 0.95);
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+
+  left: 50%;
+  bottom: -6px;
+
+  width: 100%;
+  height: 1px;
+
+  background: white;
+
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+
+  transition: transform 0.35s ease;
+}
+
+.nav-link:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+
+
+.americana-h2 {
+  color: #A0938B;
+}
+
+
+/* buttons */
+
+.connect-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 52px;
+  padding: 0 34px;
+
+  border: 1px solid white;
+  border-radius: 1000px;
+
+  color: white;
+  text-decoration: none;
+
+  background: rgba(255, 255, 255, 0.04);
+  transition: all 0.35s ease;
+}
+
+.connect-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+.standard-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  padding: 0 34px;
+  border: 1px solid #A0938B;
+  border-radius: 1000px;
+  color: #000000;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.04);
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+}
+
+.standard-btn:hover {
+  background: #5A4E49;
+  color: white;
+  border-color: #5A4E49;
+}
+
+.white-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 52px;
+  padding: 0 34px;
+
+  border: 1px solid white;
+  border-radius: 1000px;
+
+  color: white;
+  text-decoration: none;
+
+  transition: all 0.35s ease;
+}
+
+.white-btn:hover {
+    background: white;
+    color: 5A4E49;
+    border: 1px solid white;
+}
+
+.footer-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 35px;
+  padding-left: 23px;
+  padding-right: 23px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+
+  color: white;
+  background: #AA9C86;
+
+   border-radius: 1000px;
+   font-size: 11px;
+
+  transition: background-color 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.footer-btn:hover {
+
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+}
+
+.americana-h2 {
+  color: #5A4E49;
+}
+
+/* services */
+
+.services-section {
+  background: #F0ECE8;
+}
+
+/* colors */
+
+.tortora-color {
+  color: #AA9C86;
+}
+
+.h2-fawn {
+  color: #A0938B;
+}
+
+.h2-white {
+  color: #F0ECE8;
+}
+
+
+/*FOOTER HOVER*/
+
+.footer-text {
+  transition: color 0.35s ease;
+}
+
+.footer-text:hover {
+  color: #AA9C86;
+}
+
+.social-link {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.social-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+}
+
+.weddings-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.weddings-img {
+  display: block;
+  transition: filter 0.35s ease;
+}
+
+.weddings-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: "Americana Std", serif;
+  font-style: italic;
+  font-size: 22px;
+  color: white;
+
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.weddings-card:hover .weddings-img {
+  filter: brightness(60%);
+}
+
+.weddings-card:hover .weddings-overlay {
+  opacity: 1;
+}
+
+.journal-img {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.journal-img img {
+  display: block;
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.journal-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0);
+  opacity: 0;
+  transition:  0.35s ease, opacity 0.35s ease;
+}
+
+.journal-overlay p {
+  font-family: "Americana Std", serif;
+  font-style: italic;
+  font-size: 18px;
+  color: white;
+}
+
+.journal-img:hover img {
+  transform: scale(1.03);
+  filter: brightness(0.75);
+}
+
+.journal-img:hover .journal-overlay {
+  background: rgba(0, 0, 0, 0.25);
+  opacity: 1;
+}
+
+.card {
+  transition: transform 0.85s ease, box-shadow 0.35s ease;
+  transform-origin: center;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow:0 18px 40px rgba(0, 0, 0, 0.40) ;
+}
+
+/* DESTINATION WEDDING */
+
+.film-img {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.film-img img {
+  display: block;
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.film-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0);
+  opacity: 0;
+  transition: background 0.35s ease, opacity 0.35s ease;
+}
+
+.film-overlay p {
+  font-family: "Americana Std", serif;
+  font-style: italic;
+  font-size: 16px;
+  font-weight: 400;
+  color: white;
+}
+
+.film-img:hover img {
+  transform: scale(1.03);
+  filter: brightness(0.75);
+}
+
+.film-img:hover .film-overlay {
+  background: rgba(0, 0, 0, 0.25);
+  opacity: 1;
+}
+
+/* LOVE STORIES */
+
+.card-img-hover {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-img-hover img {
+  display: block;
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.card-img-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0);
+  opacity: 0;
+  transition: background 0.35s ease, opacity 0.35s ease;
+}
+
+.card-img-overlay p {
+  font-family: "Americana Std", serif;
+  font-style: italic;
+  font-size: 16px;
+  font-weight: 400;
+  color: white;
+}
+
+.card-img-hover:hover img {
+  transform: scale(1.03);
+  filter: brightness(0.75);
+}
+
+.card-img-hover:hover .card-img-overlay {
+  background: rgba(0, 0, 0, 0.25);
+  opacity: 1;
+}
+
+/* JOURNAL */
+
+.card-img-hover {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-img-hover img {
+  display: block;
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.card-img-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0);
+  opacity: 0;
+  transition: 0.35s ease, opacity 0.35s ease;
+}
+
+.card-img-overlay p {
+  font-family: "Americana Std", serif;
+  font-style: italic;
+  font-size: 14px;
+  font-weight: 400;
+  color: white;
+}
+
+.card-img-hover:hover img {
+  transform: scale(1.03);
+  filter: brightness(0.75);
+}
+
+.card-img-hover:hover .card-img-overlay {
+  background: rgba(0, 0, 0, 0.25);
+  opacity: 1;
+}
+

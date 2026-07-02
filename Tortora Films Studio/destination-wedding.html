@@ -1,0 +1,490 @@
+html<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Destination Wedding</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://use.typekit.net/ssq3muv.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="fixed top-0 left-0 z-50 w-full">
+  <nav class="glass-nav relative flex h-[137px] items-center px-[50px] max-lg:h-[100px] max-lg:px-[24px]">
+
+  <!-- MENU SINISTRA DESKTOP -->
+  <ul class="flex items-center gap-[40px] font-proxima text-[13px] font-medium text-white max-xl:gap-[22px] max-lg:hidden">
+  <li><a href="index.html" class="nav-link">Home</a></li>
+
+  <li class="group relative">
+    <a href="#" class="nav-link">Services</a>
+
+    <div class=" rounded-xl absolute left-1/2 top-full z-50 mt-[18px] w-[220px] -translate-x-1/2 bg-white px-[24px] py-[22px] opacity-0 shadow-lg transition-all duration-300 group-hover:visible group-hover:opacity-100">
+      <div class="flex flex-col gap-[18px] text-center font-proxima text-[13px] font-medium text-[#333333]">
+        <a href="elopement.html" class="transition duration-300 hover:text-[#AA9C86]">Elopement</a>
+        <a href="destination-wedding.html" class="transition duration-300 hover:text-[#AA9C86]">Destination Wedding</a>
+      </div>
+    </div>
+  </li>
+
+  <li><a href="love-stories.html" class="nav-link">Love Stories</a></li>
+  <li><a href="Special Destination.html" class="nav-link">Special Destination</a></li>
+  <li><a href="journal.html" class="nav-link">Journal</a></li>
+</ul>
+
+  <!-- HAMBURGER MOBILE -->
+  <button id="menu-btn" class="hidden max-lg:flex flex-col gap-[6px]">
+    <span class="block h-[2px] w-[28px] bg-white"></span>
+    <span class="block h-[2px] w-[28px] bg-white"></span>
+    <span class="block h-[2px] w-[28px] bg-white"></span>
+  </button>
+
+  <a href="index.html" class="absolute left-1/2 -translate-x-1/2 w-[200px] max-lg:w-[160px]">
+    <img src="./img/logo.svg" alt="Tortora Films Studio" class="w-full">
+  </a>
+
+  <!-- MENU DESTRA DESKTOP -->
+  <div class="ml-auto flex items-center gap-[36px] font-proxima text-[15px] font-medium text-white max-lg:hidden">
+    <a href="Let's Connect!.html" class="connect-btn">Let’s Connect</a>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="hidden absolute left-0 top-full w-full bg-[#5A4E49] backdrop-blur-md px-[24px] py-[32px]">
+  <ul class="flex flex-col gap-[24px] font-proxima text-[15px] text-center font-medium text-white">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+
+    <li>
+      <details class="group">
+        <summary class="mx-auto inline-flex w-fit cursor-pointer list-none nav-link [&::-webkit-details-marker]:hidden">Services</summary>
+
+        <div class="mt-[18px] flex flex-col gap-[14px] font-proxima text-[13px] font-medium text-white/80">
+          <a href="destination-wedding.html" class="transition duration-300 hover:text-white">
+            Destination Wedding
+          </a>
+
+          <a href="elopement.html" class="transition duration-300 hover:text-white">
+            Elopement
+          </a>
+        </div>
+      </details>
+    </li>
+
+    <li><a href="love-stories.html" class="nav-link">Love Stories</a></li>
+    <li><a href="Special Destination.html" class="nav-link">Special Destination</a></li>
+    <li><a href="journal.html" class="nav-link">Journal</a></li>
+    <li><a href="Let's Connect!.html" class="connect-btn inline-block w-fit">Let’s Connect</a></li>
+  </ul>
+</div>
+
+</nav>
+</header>
+
+
+<!--IMG HEADER-->
+<section class="standard-header hero relative h-[955px] overflow-hidden max-lg:h-[760px] max-md:h-[650px]">
+  
+  <img src="./img/destination wedding header.jpg" alt="" class="absolute inset-0 h-full w-full object-cover">
+
+  <div class="relative z-10 flex h-full items-center justify-center px-[40px] text-center max-sm:px-[20px]">
+    <h1 class="font-americana text-[64px] italic leading-[1.12] text-white max-lg:text-[48px] max-md:text-[38px] max-sm:text-[32px]">
+      DESTINATION WEDDING IN ITALY
+    </h1>
+  </div>
+</section>
+
+
+<!--Experience the Magic of Getting Married in Italy-->
+
+<section class="paragrafo mx-[200px] my-[100px] grid grid-cols-12 max-xl:mx-[80px] max-lg:mx-[40px] max-md:mx-[20px] max-sm:mx-[10px]">
+  
+  <div class="col-span-5 max-md:col-span-12">
+    <h2 class="h2-fawn font-americana  italic leading-[1.12] text-[#333333] text-[42px] max-md:text-[40px] max-sm:text-[36px]">
+      Experience the Magic of Getting Married in Italy
+    </h2>
+  </div>
+
+  <div class="col-span-7 max-md:col-span-12">
+    <p class="font-proxima text-[15px] leading-[1.6] text-[#333333] max-lg:text-[14px] max-md:text-[13px]">
+      Italy is a dream destination for couples worldwide who want to celebrate their love in a setting of timeless beauty and romance. From the enchanting canals of Venice to the stunning shores of Lake Como, Italy offers some of the best wedding locations in the world. Andrea Tortora Films specializes in capturing these magical moments with an authentic, cinematic touch, ensuring your special day is remembered forever.
+    </p>
+    <a href="Let's Connect!.html" class="standard-btn mt-8">Contact me</a>
+  </div>
+
+</section>
+
+<!-- Why Choose to Have a Destination Wedding in Italy -->
+
+<section class="box-section h-[800px] mb-[100px] bg-[#5A4E49]">
+  <section class="h-[800px] mb-[100px] p-[60px] max-lg:p-[40px] max-md:p-[20px]">
+  <div class="box-inner relative grid grid-cols-12 h-full overflow-hidden">
+
+<img src="./img/sfondo destination wedding.png" alt="" class=" absolute inset-0 h-full w-full object-cover">
+<div class="absolute inset-0 bg-black/35"></div>
+
+<div class="relative z-10 col-span-12 flex h-full flex-col items-center justify-center px-[40px] text-center max-sm:px-[25px]">
+  
+  <h2 class="font-americana leading-[1.12] text-white text-[42px] max-md:text-[40px] max-sm:text-[36px]">
+    Why Choose to Have a Destination Wedding in Italy
+  </h2>
+
+  <p class="my-8 max-w-[760px] font-proxima text-[15px] leading-[1.6] text-white max-lg:text-[14px] max-md:text-[13px]">
+    Italy's unique blend of history, culture, and natural beauty makes it an ideal location for a destination wedding. Couples can exchange vows in centuries-old churches, luxurious villas, or on scenic beaches. The country’s renowned cuisine and world-class wines add a special touch to any celebration, ensuring your wedding is not only beautiful but also an unforgettable experience for all your guests.
+  </p>
+
+  <a href="love-stories.html" class="button-animation white-btn font-semibold text-[15px] max-md:text-[13px]">View all Wedding</a>
+
+  </div>
+
+  </div>
+  </section>
+</section>
+
+<!-- PLANNING SECTION -->
+
+<section class="mx-[24px] my-[100px] grid grid-cols-1 gap-y-[80px] max-sm:mx-[16px] md:mx-[60px] lg:mx-[100px] xl:mx-[200px] xl:grid-cols-12 xl:gap-x-[24px]">
+
+  <!-- BLOCCO SINISTRO -->
+  <div class="left-text flex flex-col items-center justify-center text-center xl:col-span-5">
+    <h2 class="text-right font-americana leading-[1.12] text-[#5B403A] text-[42px] max-md:text-[40px] max-sm:text-[36px] max-xl:text-center">
+      Planning your
+      destination wedding
+    </h2>
+
+    <p class="text-right mt-[28px]  font-proxima text-[14px] leading-[1.8] max-xl:text-center md:text-[15px]">
+      Planning a destination wedding in Italy can be an exciting yet complex process. From choosing the perfect location to navigating legal requirements, there are many factors to consider. Working with a local wedding planner can help ensure that every detail is taken care of, allowing you to focus on enjoying your special day in this beautiful country.
+    </p>
+  </div>
+
+
+  <!-- DIVISORE CENTRALE -->
+<div class="vertical-divisore hidden xl:col-span-2 xl:flex xl:flex-col xl:items-center xl:justify-center">
+  <div class="vertical-line-top h-[350px] w-[1px] bg-[#B8AAA3]"></div>
+
+  <img 
+    src="./img/simbolo.svg" 
+    alt=""
+    class="vertical-logo my-[32px] w-[50px] opacity-60"
+  >
+
+  <div class="vertical-line-bottom h-[350px] w-[1px] bg-[#B8AAA3]"></div>
+</div>
+
+
+  <!-- BLOCCO DESTRO -->
+  <div class="flex flex-col gap-[48px] xl:col-span-5 xl:gap-[56px]">
+
+    <!-- ITEM 1 -->
+    <div class="ww-item">
+      <h3 class="tortora-color font-americana text-[36px] italic leading-none md:text-[40px] xl:text-[42px]">
+        What
+      </h3>
+
+      <h4 class="mt-[8px] font-proxima text-[17px] font-semibold text-[#5B403A] md:text-[18px]">
+        What Makes Italy Perfect for a Destination Wedding
+      </h4>
+
+      <p class="mt-[8px] font-proxima text-[14px] leading-[1.8] text-[#5B403A]/80 md:text-[15px]">
+        Italy’s unique blend of history, culture, and natural beauty creates an ideal setting for a destination wedding. Couples can exchange vows in centuries-old churches, luxurious villas, or on scenic beaches.
+      </p>
+    </div>
+
+
+    <!-- ITEM 2 -->
+    <div class="ww-item">
+      <h3 class="tortora-color font-americana text-[36px] italic leading-none md:text-[40px] xl:text-[42px]">
+        Why
+      </h3>
+
+      <h4 class="mt-[8px] font-proxima text-[17px] font-semibold text-[#5B403A] md:text-[18px]">
+        Why Choose a Wedding Videographer for Your Special Day
+      </h4>
+
+      <p class="mt-[8px] font-proxima text-[14px] leading-[1.8] text-[#5B403A]/80 md:text-[15px]">
+        A professional wedding videographer can capture the essence and emotions of your special day in a way that photos alone cannot.
+      </p>
+    </div>
+
+
+    <!-- ITEM 3 -->
+    <div class="ww-item">
+      <h3 class="tortora-color font-americana text-[36px] italic leading-none md:text-[40px] xl:text-[42px]">
+        When
+      </h3>
+
+      <h4 class="mt-[8px] font-proxima text-[17px] font-semibold text-[#5B403A] md:text-[18px]">
+        When to Get Married in Italy
+      </h4>
+
+      <p class="mt-[8px] font-proxima text-[14px] leading-[1.8] text-[#5B403A]/80 md:text-[15px]">
+        The best time to get married in Italy depends on your preferred weather and location. Spring and early autumn are often ideal for pleasant temperatures and beautiful landscapes.
+      </p>
+    </div>
+
+
+    <!-- ITEM 4 -->
+    <div class="ww-item">
+      <h3 class="tortora-color font-americana text-[36px] italic leading-none md:text-[40px] xl:text-[42px]">
+        How
+      </h3>
+
+      <h4 class="mt-[8px] font-proxima text-[17px] font-semibold text-[#5B403A] md:text-[18px]">
+        How to Film Your Wedding Ceremony
+      </h4>
+
+      <p class="mt-[8px] font-proxima text-[14px] leading-[1.8] text-[#5B403A]/80 md:text-[15px]">
+        Capturing your wedding day requires a skilled and experienced videographer, able to document both intimate details and the emotional flow of the celebration.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- DIVISORE -->
+
+<div class="mx-[200px] mb-[100px] max-xl:mx-[80px] max-lg:mx-[40px] max-md:mx-[20px]">
+  <div class="bottom-line-animation w-full h-[1px] bg-[#C9C0BE]"></div>
+</div>
+
+<!-- TOP LOCATIONS FOR A DESTINATION WEDDING IN ITALY -->
+
+  <section class="top-locations-w mx-[200px] my-[120px] max-xl:mx-[80px] max-lg:mx-[40px] max-md:mx-[20px] max-sm:mx-[10px]">
+  <div class="flex flex-col items-center">
+    
+    <h2 class="font-americana text-center h2-fawn text-[42px] max-md:text-[40px] max-sm:text-[36px]">
+      Top Locations for a Destination Wedding in Italy
+    </h2>
+
+    <p class="mt-8 text-center font-proxima text-[14px] leading-[2.3] text-[#2D2D2D] md:text-[15px]">
+      <span class="font-semibold">Lake Como:</span> Renowned for its breathtaking views and luxurious villas.<br>
+      <span class="font-semibold">Dolomites:</span> Perfect for a picturesque mountain wedding.<br>
+      <span class="font-semibold">Venice:</span> Ideal for a romantic, fairy-tale setting.<br>
+      <span class="font-semibold">Lake Garda:</span> Known for its serene beauty and charming atmosphere.<br>
+      <span class="font-semibold">Amalfi Coast:</span> Offers dramatic cliffs and sparkling waters.<br>
+      <span class="font-semibold">Puglia:</span> Praised for its rustic charm and beautiful coastline.<br>
+      <span class="font-semibold">Sardinia:</span> Features pristine beaches and clear blue waters.
+    </p>
+
+  </div>
+</section>
+
+<!-- MY WEDDING FILMS-->
+
+<section class="films-section bg-[#F0ECE8] py-[100px]">
+  <div class="mx-[200px] max-xl:mx-[80px] max-lg:mx-[40px] max-md:mx-[20px] max-sm:mx-[10px]">
+    <div class="flex flex-col items-center justify-center text-center">
+      
+      <h2 class="font-americana text-[#2D2D2D]  text-[44px] leading-[1.12] text-[42px] max-md:text-[40px] max-sm:text-[36px]">
+        Stories of unrepeatable experiences<br>
+        WATCH MY WEDDING FILMS
+      </h2>
+
+      <div class="mt-[48px] grid w-full grid-cols-12 gap-[24px] max-md:gap-[18px]">
+        
+  <div class="col-span-3 max-lg:col-span-6 max-sm:col-span-12">
+    <div class="film-img">
+      <img src="./img/lakecomomicroweddingfilm3.webp" alt="" class="h-[360px] w-full object-cover">
+      <div class="film-overlay"><p>View</p></div>
+    </div>
+  </div>
+
+  <div class="col-span-3 max-lg:col-span-6 max-sm:col-span-12">
+    <div class="film-img">
+      <img src="./img/weddingvideolakecomo6.jpg" alt="" class="h-[360px] w-full object-cover">
+      <div class="film-overlay"><p>View</p></div>
+    </div>
+  </div>
+
+  <div class="col-span-3 max-lg:col-span-6 max-sm:col-span-12">
+    <div class="film-img">
+      <img src="./img/la-dolce-vita-in-amalfi-coast-wedding-film-amada-and-felix-10.webp" alt="" class="h-[360px] w-full object-cover">
+      <div class="film-overlay"><p>View</p></div>
+    </div>
+  </div>
+
+  <div class="col-span-3 max-lg:col-span-6 max-sm:col-span-12">
+    <div class="film-img">
+      <img src="./img/Untitled_2.1.1.jpg" alt="" class="h-[360px] w-full object-cover">
+      <div class="film-overlay"><p>View</p></div>
+    </div>
+  </div>
+
+</div>
+
+      <a href="love-stories.html" class="standard-btn mt-8 ">View all my Weddings</a>
+
+    </div>
+
+  </div>
+</section>
+
+<!--FOOTER-->
+
+<footer class=" bg-[#2D2D2D] text-white">
+
+  <div class="flex w-full items-center gap-[80px] pt-[60px] max-md:gap-[32px]">
+    <div class="h-[1px] flex-1 bg-white/40"></div>
+    <img src="./img/simbolo bianco.svg" alt="" class="w-[56px]">
+    <div class="h-[1px] flex-1 bg-white/40"></div>
+  </div>
+
+ 
+<!--CONTENUTI-->
+
+  <div class="mx-[200px] pb-[60px] pt-[90px] max-xl:mx-[80px] max-lg:mx-[40px] max-md:mx-[20px] max-sm:mx-[10px]">
+
+    <div class="grid grid-cols-12 gap-[24px]">
+ 
+      <!--COL 1 -POST JOURNAL-->
+      
+      <div class="col-span-3 max-lg:col-span-6 max-sm:col-span-12">
+        <h2 class="font-proxima text-[18px] font-semibold text-white">Popular Posts</h2>
+
+        <div class="mt-[32px] flex flex-col gap-[34px]">
+
+          <div class="flex gap-[16px]">
+              <img src="./img/TRENDS.png" alt="" class="h-[74px] w-[74px] rounded-[6px] object-cover">
+              <div>
+                <p class="footer-text font-proxima text-[15px] text-white leading-[1.4]">2026 Italian Wedding Video Trends American Couples Love</p>
+                <p class="mt-[6px] font-proxima text-[12px] text-[#B8AAA3]">August 31 - 2025</p>
+              </div>
+            </div>
+
+          <div class="flex gap-[16px]">
+              <img src="./img/LOCATION.png" alt="" class="h-[74px] w-[74px] rounded-[6px] object-cover">
+              <div>
+                <p class="footer-text text-[15px] text-white leading-[1.4]">
+                  Epic Wedding in Portovenere: Love, Storms, and Medieval Romance
+                </p>
+                <p class="mt-[6px] font-proxima text-[12px] text-[#B8AAA3]">July 05 - 2024</p>
+              </div>
+            </div>
+
+          <div class="flex gap-[16px]">
+              <img src="./img/AWARDS.png" alt="" class="h-[74px] w-[74px] rounded-[6px] object-cover">
+              <div>
+                <p class=" footer-text text-[15px] text-white leading-[1.4]">
+                  Who is the Best Wedding Videographer in Italy 2023?
+                </p>
+                <p class="mt-[6px] font-proxima text-[12px] text-[#B8AAA3]">June 21 - 2024</p>
+              </div>
+            </div>
+
+        </div>
+      </div>
+
+      <!--COL 2 - CATEGORIE E TAG-->
+
+    <div class="col-span-3 max-lg:col-span-6 max-sm:col-span-12">
+        <h2 class="font-proxima text-[18px] font-semibold text-white">Categories</h2>
+
+        <div class="mt-[32px] flex flex-col gap-[20px]">
+
+          <div class="grid grid-cols-1">
+            <p class="flex items-center gap-[12px] text-[#AA9C86]"><span class="h-[1px] w-[18px] bg-[#AA9C86]"></span>TRENDS</p>
+          </div>
+
+          <div class="grid grid-cols-1">
+            <p class="flex items-center gap-[12px] text-[#AA9C86]"><span class="h-[1px] w-[18px] bg-[#AA9C86]"></span>LOCATION</p>
+          </div>
+
+          <div class="grid grid-cols-1">
+            <p class="flex items-center gap-[12px] text-[#AA9C86]"><span class="h-[1px] w-[18px] bg-[#AA9C86]"></span>AWARDS</p>
+          </div>
+
+          <h2 class="font-proxima text-[18px] font-semibold text-white">Tags</h2>
+
+          <div class="grid grid-cols-3 gap-[24px]">
+            <button class="col-span-1 footer-btn">TRENDS</button>
+            <button class="col-span-1 footer-btn">LOCATION</button>
+            <button class="col-start-1 col-span-1 footer-btn">AWARDS</button>
+          </div>
+
+        </div>
+      </div>
+      
+
+      <!--COL 3 MENU E AIUTO-->
+
+      <div class="col-span-3 max-lg:col-span-6 max-sm:col-span-12">
+        <h2 class="font-proxima text-[18px] font-semibold text-white">
+          Learn More
+        </h2>
+
+        <div class="mt-[28px] flex flex-col gap-[24px] font-proxima text-[15px] text-white">
+          <a href="Special Destination.html" class="footer-text">Special Destination</a>
+          <a href="love-stories.html" class="footer-text">Love Stories</a>
+          <a href="journal.html" class="footer-text">Journal</a>
+        </div>
+
+        <h2 class="mt-[44px] font-proxima text-[18px] font-semibold text-white">
+          Need Help?
+        </h2>
+
+        <div class="mt-[28px] flex flex-col gap-[24px] font-proxima text-[15px] text-white">
+          <a href="#" class="footer-text">Privacy Policy</a>
+          <a href="#" class="footer-text">Cookie Policy</a>
+        </div>
+      </div>
+
+      <!--CONTATTI-->
+
+      <div class="col-span-3 max-lg:col-span-6 max-sm:col-span-12">
+        <h2 class="font-proxima text-[18px] font-semibold text-white">
+          Let's Connect
+        </h2>
+
+        <div class="my-[28px] flex flex-col gap-[24px] font-proxima text-[15px] text-white/85">
+          <a href="mailto:info@andreatortorafilms.com" class="footer-text">Info@andreatortorafilms.com</a>
+          <a href="tel:+393495562995" class="footer-text">+39 349 5562 995</a>
+        </div>
+
+        <button class="footer-btn col-span-2">Request information</button>
+
+        <h2 class="mt-[44px] font-proxima text-[18px] font-semibold text-white">
+          Elsewhere
+        </h2>
+
+        <div class="mt-[20px] flex items-center gap-[24px] font-proxima text-[22px] font-semibold text-white">
+          <a href="https://www.facebook.com/AndreaTortoraVideomaker" class="social-link">
+            <img src="img/facebook.svg" alt="">
+          </a>
+          <a href="https://www.instagram.com/andreatortorafilms/" class="social-link">
+            <img src="img/instagram.svg" alt="">
+          </a>
+          <a href="https://www.youtube.com/@andreatortorafilms" class="social-link">
+            <img src="img/youtube.svg" alt="">
+          </a>
+          <a href="https://www.vimeo.com/andreatortorafilms" class="social-link">
+            <img src="img/vimeo.svg" alt="">
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="mt-[90px] text-center font-proxima text-[15px] text-white/80">
+      © 2026 Andrea Tortora Films. All rights reserved. VAT Number 04433970169.
+    </p>
+
+  </div>
+
+</footer>
+
+
+
+
+
+  
+  
+  
+  
+  
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body> 
+</html>
